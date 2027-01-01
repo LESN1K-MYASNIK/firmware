@@ -14,7 +14,6 @@
 static DeviceButtons buttonsCfg() { return DeviceButtons{L_BTN, R_BTN, UP_BTN, DW_BTN, SEL_BTN}; }
 
 void _setup_gpio() {
-    // Примусове апаратне скидання дисплея перед ініціалізацією
     pinMode(TFT_CS, OUTPUT);
     digitalWrite(TFT_CS, HIGH);
     pinMode(TFT_RST, OUTPUT);
