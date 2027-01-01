@@ -14,16 +14,6 @@
 static DeviceButtons buttonsCfg() { return DeviceButtons{L_BTN, R_BTN, UP_BTN, DW_BTN, SEL_BTN}; }
 
 void _setup_gpio() {
-    pinMode(TFT_CS, OUTPUT);
-    digitalWrite(TFT_CS, HIGH);
-    pinMode(TFT_RST, OUTPUT);
-    digitalWrite(TFT_RST, HIGH);
-    delay(20);
-    digitalWrite(TFT_RST, LOW);
-    delay(50);
-    digitalWrite(TFT_RST, HIGH);
-    delay(150);
-
     bruceConfigPins.rotation = 3;
 
     // CC1101 та NRF24 на спільній шині SPI (sck=13, miso=11, mosi=12) та спільному CE/GDO0=9
